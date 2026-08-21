@@ -1,0 +1,282 @@
+[
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Compact Electric SUV Auto",
+    "sipp": "CFAE",
+    "transmission": "Automatic",
+    "models": "Vauxhall Mokka or similar",
+    "passengers": 5,
+    "luggage": 2
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Compact Plug-in Hybrid SUV Auto",
+    "sipp": "CFAH",
+    "transmission": "Automatic",
+    "models": "Kia Niro or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Compact SUV Auto",
+    "sipp": "CFAR",
+    "transmission": "Automatic",
+    "models": "Nissan Juke or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Compact SUV",
+    "sipp": "CFMR",
+    "transmission": "Manual",
+    "models": "Nissan Juke or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Intermediate Electric SUV Auto",
+    "sipp": "IFAE",
+    "transmission": "Automatic",
+    "models": "Mazda MX30 or similar",
+    "passengers": 5,
+    "luggage": 2
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Intermediate Hybrid SUV Auto",
+    "sipp": "IFAH",
+    "transmission": "Automatic",
+    "models": "Vauxhall Grandland X or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Intermediate Plug-in Hybrid SUV Auto",
+    "sipp": "IFAH",
+    "transmission": "Automatic",
+    "models": "Peugeot 3008 or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Intermediate SUV Auto",
+    "sipp": "IFAR",
+    "transmission": "Automatic",
+    "models": "Nissan Qashqai or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Intermediate SUV",
+    "sipp": "IFMR",
+    "transmission": "Manual",
+    "models": "Nissan Qashqai or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Standard Electric SUV Auto",
+    "sipp": "SFAE",
+    "transmission": "Automatic",
+    "models": "Volvo XC40 or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Standard Plug-in Hybrid SUV Auto",
+    "sipp": "SFAH",
+    "transmission": "Automatic",
+    "models": "Ford Kuga or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Standard SUV Auto",
+    "sipp": "SFAR",
+    "transmission": "Automatic",
+    "models": "Ford Kuga or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Standard SUV",
+    "sipp": "SFMR",
+    "transmission": "Manual",
+    "models": "Ford Kuga or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Full Size Electric SUV Auto",
+    "sipp": "FFAE",
+    "transmission": "Automatic",
+    "models": "Mustang Mach E or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Large SUV Auto",
+    "sipp": "FFAR",
+    "transmission": "Automatic",
+    "models": "Volvo XC60 or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Large SUV",
+    "sipp": "FFMR",
+    "transmission": "Manual",
+    "models": "Volvo XC60 or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Premium Electric SUV Auto",
+    "sipp": "PFAE",
+    "transmission": "Automatic",
+    "models": "Mercedes EQC or similar",
+    "passengers": 5,
+    "luggage": 3
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Premium SUV Auto",
+    "sipp": "PFAR",
+    "transmission": "Automatic",
+    "models": "Volvo XC90 or similar",
+    "passengers": 7,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Luxury Electric SUV Auto",
+    "sipp": "LFAE",
+    "transmission": "Automatic",
+    "models": "BMW iX or similar",
+    "passengers": 5,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Luxury SUV Auto",
+    "sipp": "LFAR",
+    "transmission": "Automatic",
+    "models": "BMW X5 or similar",
+    "passengers": 5,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Executive 4x4 Auto",
+    "sipp": "XFAR",
+    "transmission": "Automatic",
+    "models": "Range Rover Sport or similar",
+    "passengers": 5,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "SUVs",
+    "class_name": "Executive 4x4",
+    "sipp": "XFMR",
+    "transmission": "Manual",
+    "models": "Range Rover Sport or similar",
+    "passengers": 5,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "Full Size Passenger Van Auto",
+    "sipp": "FVAR",
+    "transmission": "Automatic",
+    "models": "Volkswagen Caddy or similar",
+    "passengers": 7,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "Full Size Passenger Van",
+    "sipp": "FVMR",
+    "transmission": "Manual",
+    "models": "Volkswagen Caddy or similar",
+    "passengers": 7,
+    "luggage": 4
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "7 Seater SUV Auto",
+    "sipp": "FFAR",
+    "transmission": "Automatic",
+    "models": "Peugeot 5008 or similar",
+    "passengers": 7,
+    "luggage": 1
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "7 Seater SUV",
+    "sipp": "FFMR",
+    "transmission": "Manual",
+    "models": "Peugeot 5008 or similar",
+    "passengers": 7,
+    "luggage": 1
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "Large Passenger Van Auto",
+    "sipp": "SVAR",
+    "transmission": "Automatic",
+    "models": "Ford Tourneo Custom or similar",
+    "passengers": 9,
+    "luggage": 8
+  },
+  {
+    "region": "GB",
+    "category": "Passenger Vans",
+    "class_name": "Large Passenger Van",
+    "sipp": "SVMR",
+    "transmission": "Manual",
+    "models": "Ford Tourneo Custom or similar",
+    "passengers": 9,
+    "luggage": 8
+  }
+]
